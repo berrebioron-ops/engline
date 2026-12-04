@@ -1,5 +1,5 @@
 // אינגליין בלי שרת . שומר את האפליקציה בטלפון כדי שתעבוד גם בלי אינטרנט
-const CACHE = 'engline-c231267790';
+const CACHE = 'engline-9b193a9c60';
 const FILES = ['./', './index.html', './manifest.json', './icon-180.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
